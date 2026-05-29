@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agro Forte - Tecnologia e Sustentabilidade no campo.">
+    <title>Agro Forte | Futuro Sustentável</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header id="main-header">
+        <nav class="navbar container">
+            <div class="logo">
+                <h1>Agro<span>Forte</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#sobre">Missão</a></li>
+                <li><a href="#tecnologia">Inovação</a></li>
+                <li><a href="#dados">Dashboard</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <button id="theme-toggle" aria-label="Mudar tema">🌙</button>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container reveal">
+            <h2 class="hero-title">O Futuro do Campo é <span>Sustentável</span></h2>
+            <p class="hero-subtitle">Unindo a força da terra com a precisão da tecnologia. Descubra como a agricultura moderna garante produtividade sem comprometer o amanhã.</p>
+            <div class="hero-buttons">
+                <a href="#tecnologia" class="btn btn-primary">Conhecer Tecnologias</a>
+                <a href="#sobre" class="btn btn-secondary">Nossa Visão</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="section-padding background-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Os 3 Pilares da Sustentabilidade</h2>
+                <p>O agronegócio do futuro equilibra crescimento e preservação.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card reveal delay-1">
+                    <div class="card-icon">🌱</div>
+                    <h3>Ambiental</h3>
+                    <p>Rotação de culturas, plantio direto e preservação de nascentes. Reduzimos a pegada de carbono maximizando a absorção de CO2 pelo solo.</p>
+                </div>
+                <div class="card reveal delay-2">
+                    <div class="card-icon">👥</div>
+                    <h3>Social</h3>
+                    <p>Valorização do trabalhador rural, educação no campo e fomento à sucessão familiar, garantindo qualidade de vida para quem produz.</p>
+                </div>
+                <div class="card reveal delay-3">
+                    <div class="card-icon">📈</div>
+                    <h3>Econômico</h3>
+                    <p>Otimização de recursos através de gestão inteligente, reduzindo desperdícios e aumentando a rentabilidade das safras de forma constante.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologia" class="section-padding">
+        <div class="container">
+            <div class="tech-layout">
+                <div class="tech-text reveal">
+                    <h2>Agricultura de <span>Precisão</span></h2>
+                    <p>A união perfeita entre hardware de alto desempenho e a terra. Desde drones de mapeamento a sensores IoT no solo, a tecnologia revolucionou o campo.</p>
+                    <ul class="tech-list">
+                        <li>
+                            <strong>Sensores IoT:</strong> Monitoramento de umidade e nutrientes em tempo real, evitando desperdício de água.
+                        </li>
+                        <li>
+                            <strong>Drones Autônomos:</strong> Mapeamento aéreo com câmeras multiespectrais para identificar pragas antecipadamente.
+                        </li>
+                        <li>
+                            <strong>IA e Big Data:</strong> Algoritmos preditivos que cruzam dados climáticos para indicar o momento exato do plantio.
+                        </li>
+                        <li>
+                            <strong>Maquinário Inteligente:</strong> Tratores guiados por GPS com precisão milimétrica, otimizando o uso de fertilizantes.
+                        </li>
+                    </ul>
+                </div>
+                <div class="tech-image reveal delay-2">
+                    <div class="tech-dashboard-mockup">
+                        <div class="mockup-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="mockup-body">
+                            <code>
+                                > Iniciando scan do solo...<br>
+                                > Umidade: 42% (Ideal)<br>
+                                > Nitrogênio: Nível Estável<br>
+                                > Drone D-04: Rota concluída.<br>
+                                > Status: Otimização Ativa.
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dados" class="section-padding background-dark text-white">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Monitoramento em Tempo Real</h2>
+                <p>Acompanhe os indicadores simulados de uma fazenda inteligente.</p>
+            </div>
+            <div class="dashboard-grid">
+                <div class="dash-card reveal delay-1">
+                    <h4>Umidade do Solo</h4>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="bar-umidade" style="width: 0%"></div>
+                    </div>
+                    <span id="txt-umidade">Calculando...</span>
+                </div>
+                <div class="dash-card reveal delay-2">
+                    <h4>Eficiência Hídrica</h4>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="bar-agua" style="width: 0%"></div>
+                    </div>
+                    <span id="txt-agua">Calculando...</span>
+                </div>
+                <div class="dash-card reveal delay-3">
+                    <h4>Energia Solar Gerada</h4>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="bar-energia" style="width: 0%"></div>
+                    </div>
+                    <span id="txt-energia">Calculando...</span>
+                </div>
+            </div>
+            <div class="stats-counter reveal">
+                <div class="stat">
+                    <h3 class="counter" data-target="1500">0</h3>
+                    <p>Hectares Monitorados</p>
+                </div>
+                <div class="stat">
+                    <h3 class="counter" data-target="45">0</h3>
+                    <p>Sensores Ativos</p>
+                </div>
+                <div class="stat">
+                    <h3 class="counter" data-target="98">0</h3>
+                    <p>% Sustentabilidade</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section-padding background-light">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-info reveal">
+                    <h2>Junte-se à Revolução Verde</h2>
+                    <p>Tem dúvidas sobre como implementar tecnologias sustentáveis na sua produção? Entre em contato com nossa equipe de especialistas.</p>
+                    <div class="info-item">
+                        <strong>📍 Localização:</strong>
+                        <span>Polo Tecnológico Agro, Paraná - PR</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>📧 Email:</strong>
+                        <span>contato@agroforte.com.br</span>
+                    </div>
+                </div>
+                <form id="contact-form" class="reveal delay-2">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Ex: João Pedro">
+                        <span class="error-msg" id="error-nome">Por favor, insira um nome válido.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail Corporativo</label>
+                        <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                        <span class="error-msg" id="error-email">Por favor, insira um e-mail válido.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Como podemos ajudar?</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required placeholder="Descreva sua necessidade..."></textarea>
+                        <span class="error-msg" id="error-mensagem">A mensagem não pode estar vazia.</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem</button>
+                    <div id="form-success" class="hidden">Mensagem enviada com sucesso! Entraremos em contato.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h2>Agro<span>Forte</span></h2>
+                <p>Desenvolvendo o futuro através da tecnologia e respeito à natureza.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="#hero">Início</a></li>
+                    <li><a href="#sobre">Sustentabilidade</a></li>
+                    <li><a href="#tecnologia">Tecnologias</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Agro Forte. Todos os direitos reservados. Código desenvolvido com foco em alta performance.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
